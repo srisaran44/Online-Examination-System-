@@ -108,8 +108,7 @@ Describe the steps performed in a UML use case.
 
 
 # SEQUENCE DIAGRAM
-<img width="1229" height="793" alt="image" src="https://github.com/user-attachments/assets/faf3ed36-cf68-43e4-a8de-ec5c88e863f8" />
-
+<img width="935" height="716" alt="image" src="https://github.com/user-attachments/assets/f50f1736-5178-4a95-97cb-bdf88e505a1b" />
 A sequence diagram is a type of intera jon diagram because it describes how- and in what order a group of objects works together. These diagrams are used by software developers and business professionals to understand requirements for
 
 a new system or to document an existing process. Sequence diagrams are sometimes known as event diagrams or event scenarios.
