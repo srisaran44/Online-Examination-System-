@@ -21,7 +21,7 @@ To develop the Online Examination System using Star UML.
 UML DIAGRAMS
 
 # USE CASE DIAGRAM
-<img width="1100" height="821" alt="image" src="https://github.com/user-attachments/assets/6fc59f74-75e7-41ba-8e78-932796e53bb1" />
+<img width="893" height="808" alt="image" src="https://github.com/user-attachments/assets/b6c2504a-0c9a-41cf-a40c-8937f51508e5" />
 A use case diagram is a graphical depiction of a user's possible interactions with a system. The use cases are represented by either circles or ellipses. The actors are often shown as stick figures.
 
 UML is the modeling toolkit that you can use to build your diagrams. Use cases are represented with a labeled oval shape.
@@ -62,7 +62,7 @@ Create detailed charts that…
 
 
 # COMMUNICTION DIAGRAM:
-<img width="493" height="417" alt="image" src="https://github.com/user-attachments/assets/cf403105-6b78-4131-b3c1-8930a5b6040a" />
+<img width="722" height="447" alt="image" src="https://github.com/user-attachments/assets/3134a491-9655-4208-b773-d25e54513bcf" />
 
 
 A communication diagram offers the same information as a sequence diagram, but while a sequence diagram emphasizes the time and order of events, a communication diagram emphasizes the messages exchanged between objects in an application. Sequence diagrams can fall short of offering the "big picture."
