@@ -1,7 +1,7 @@
 # Online-Examination-System
-# Reg No:
-# Name:
-# Date:
+# Reg No:212225240159
+# Name:SRI SARAN  j
+# Date:01/12/2026
 
 
 # AIM:
@@ -62,7 +62,8 @@ Create detailed charts that…
 
 
 # COMMUNICTION DIAGRAM:
-<img width="997" height="295" alt="exp 2 communication drawio" src="https://github.com/user-attachments/assets/238eaba4-2b11-4af1-9bf4-bc9f3fc085ab" />
+<img width="493" height="417" alt="image" src="https://github.com/user-attachments/assets/cf403105-6b78-4131-b3c1-8930a5b6040a" />
+
 
 A communication diagram offers the same information as a sequence diagram, but while a sequence diagram emphasizes the time and order of events, a communication diagram emphasizes the messages exchanged between objects in an application. Sequence diagrams can fall short of offering the "big picture."
 
